@@ -1,1 +1,1 @@
-pip install fastmcp
+pip install fastmcp[apps]
